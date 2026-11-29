@@ -10,7 +10,7 @@ ROWS = {
     "H7b": r"prior shift: $J$ closer to training-prior ridge than to OLS",
 }
 L = [r"\begin{table}[h]", r"\centering\footnotesize",
-     r"\caption{Pre-registration 2 (tag \texttt{prereg2-94b6cf8}), registered before these analyses ran. H6: one-sided "
+     r"\caption{Pre-registration 2 (\PreregTwoRef), registered before these analyses ran. H6: one-sided "
      r"episode-level bootstrap per model; H7: one-sided paired $t$-test over 10 training seeds (difference in mean squared "
      r"distance of the $A$ block, $t{=}8,\dots,47$). Holm correction over all 11 tests.}\label{tab:confirm}",
      r"\begin{tabular}{p{4.7cm}lrrc}", r"\toprule", r"test & model & estimate [95\% CI] & $p_{\rm Holm}$ & holds \\", r"\midrule"]

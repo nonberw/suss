@@ -13,6 +13,8 @@
 \ifdefined\arxivpreprint  % set by scripts/package.sh for the arXiv source only
   \jmlrproceedings{}{Preprint}\jmlrvolume{}\jmlrpages{}\jmlryear{2026}
 \fi
+\newif\ifanon\anonfalse  % paper/ids.tex: identifiers shown (single-blind)
+\input{ids}
 \input{numbers}
 \newcommand{\PENDING}[1]{\textbf{[#1 pending]}}
 

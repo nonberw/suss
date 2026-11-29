@@ -1,7 +1,7 @@
 \section{Experimental design}\label{sec:setup}
 
 \paragraph{Pre-registration and statistics.} Hypotheses, metrics, seeds, thresholds and tests were committed before
-the main experiments (\texttt{PREREGISTRATION.md}, commit \texttt{d134c5a}); deviations are in Appendix~\ref{app:dev}.
+the main experiments (\texttt{PREREGISTRATION.md}, commit \PreregOneId); deviations are in Appendix~\ref{app:dev}.
 Confirmatory claims use a hierarchical bootstrap (seeds, then episodes; $10^4$ resamples) with Holm correction
 over the 13 confirmatory tests. Every model is a GPT-style causal decoder (pre-LN, $d{=}128$, 4 layers, 4 heads, 0.8M
 parameters) trained from scratch with three seeds on a 4\,GB laptop GPU.

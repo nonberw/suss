@@ -12,14 +12,16 @@ rm -f submission/supplement.zip submission/arxiv_source.zip
 python - <<'EOF'
 import glob, os, zipfile
 with zipfile.ZipFile("submission/supplement.zip", "w", zipfile.ZIP_DEFLATED) as z:
-    files = ["PREREGISTRATION.md", "docs/DEVIATIONS.md", "docs/LITERATURE.md", "README.md", "LICENSE", "requirements.txt",
+    files = ["PREREGISTRATION.md", "PREREGISTRATION_2.md", "docs/DEVIATIONS.md", "docs/LITERATURE.md", "README.md", "LICENSE", "requirements.txt",
              "results/SUMMARY.md", "results/summary.json"]
-    files += glob.glob("suss/*.py") + glob.glob("scripts/*.py") + glob.glob("scripts/*.sh") + glob.glob("tests/*.py") + glob.glob("results/pilots/*.log")
+    files += glob.glob("suss/*.py") + glob.glob("scripts/*.py") + glob.glob("scripts/*.sh") + glob.glob("tests/*.py") + glob.glob("results/pilots/*.log") + glob.glob("results/confirm/*.json") + glob.glob("results/confirm/*.md")
     for f in files:
         z.write(f, f)
 with zipfile.ZipFile("submission/arxiv_source.zip", "w", zipfile.ZIP_DEFLATED) as z:
     for f in glob.glob("paper/*.tex") + glob.glob("paper/*.cls") + glob.glob("paper/*.bib") + glob.glob("paper/*.bbl") + glob.glob("paper/figs/*.pdf"):
         arc = os.path.relpath(f, "paper").replace(os.sep, "/")
+        if "tmlr" in arc:  # the double-blind TMLR version is not part of the arXiv source
+            continue
         if arc == "main.tex":  # arXiv version: "Preprint" header instead of the PMLR proceedings header
             src = open(f, encoding="utf-8").read().replace("\\documentclass{l4dc2027}", "\\def\\arxivpreprint{}\n\\documentclass{l4dc2027}", 1)
             assert "arxivpreprint{}" in src

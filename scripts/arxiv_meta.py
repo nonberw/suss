@@ -3,6 +3,9 @@
 import re
 
 macros = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", open("paper/numbers.tex", encoding="utf-8").read()))
+# the public (non-anonymous) branch of paper/ids.tex, for one-line definitions such as \CodeAvailability
+ids = open("paper/ids.tex", encoding="utf-8").read()
+macros.update(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}\s*$", ids.split("\\else", 1)[1].split("\\fi", 1)[0], re.M))
 s = open("paper/abstract.tex", encoding="utf-8").read()
 for _ in range(3):
     s = re.sub(r"\\([A-Za-z]+)(?![A-Za-z])", lambda m: macros.get(m.group(1), "\\" + m.group(1)), s)

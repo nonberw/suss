@@ -1,0 +1,19 @@
+% Identifiers that would reveal the author in a double-blind submission. main.tex (L4DC, single-blind, and the
+% public preprint) sets \anonfalse; main_tmlr.tex (TMLR, double-blind) sets \anontrue.
+\ifanon
+  \newcommand{\PreregOneId}{(identifier withheld for review)}
+  \newcommand{\PreregTwoRef}{identifier withheld for review}
+  \newcommand{\PreregOneSentence}{It is a commit in the project's version history (identifier withheld for review), not
+  externally time-stamped (a public archive of the repository is later).}
+  \newcommand{\PreregTwoDetail}{(pushed to the project's public repository; identifier withheld for review)}
+  \newcommand{\CodeAvailability}{Code, pre-registration and every number are in the anonymized supplementary material.}
+  \newcommand{\AuthorshipNote}{The work used substantial AI assistance (see the statement after the main text).}
+\else
+  \newcommand{\PreregOneId}{\texttt{d134c5a}}
+  \newcommand{\PreregTwoRef}{tag \texttt{prereg2-94b6cf8}}
+  \newcommand{\PreregOneSentence}{It is the commit tagged \texttt{prereg-d134c5a}, not externally time-stamped (the
+  Zenodo archive, doi:10.5281/zenodo.24031898, is later).}
+  \newcommand{\PreregTwoDetail}{(commit \texttt{94b6cf8}, tag \texttt{prereg2-94b6cf8}, pushed publicly)}
+  \newcommand{\CodeAvailability}{Code, pre-registration and every number are public.}
+  \newcommand{\AuthorshipNote}{Single-author work with substantial AI assistance (see below).}
+\fi
