@@ -38,7 +38,7 @@ Numbers are from `results/summary.json`: 3 pre-registered training seeds per mod
 
 Plus: a scale study (longer, deeper, wider, a 4-state/2-input system), and the textbook theory restated for closed-loop in-context prediction (Bayes risk, its n p sigma^2 / t law, closed-loop non-identifiability), with proofs, presented as background rather than as a contribution.
 
-## The scoreboard
+## The scoreboard.
 
 13 pre-registered tests, Holm-corrected. 7 held up, 6 did not, including the headline mechanism. They all stay in the paper. Full table with confidence intervals and p-values: [`results/SUMMARY.md`](results/SUMMARY.md).
 
