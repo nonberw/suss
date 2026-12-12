@@ -22,7 +22,7 @@ A pre-registered, mechanistic study, trained from scratch on a laptop GPU (RTX 3
 
 **[Paper (PDF)](paper/main.pdf)** | **[Live demo](https://nonberw.github.io/suss/demo/)** | **[Project page](https://nonberw.github.io/suss/)** | **[Quickstart notebook](notebooks/quickstart.ipynb)** | **[Trained models](https://huggingface.co/nonberew/suss-models)** | **[Pre-registration](PREREGISTRATION.md)** | **[Deviations](docs/DEVIATIONS.md)**
 
-## TL;DR.
+## TL;DR
 
 Numbers are from `results/summary.json`: 3 pre-registered training seeds per model (10 for the replication of experiment A), 4096 test episodes, hierarchical bootstrap, Holm correction over the 13 pre-registered tests. Anything added after the pre-registration is labelled exploratory, here and in the paper.
 
