@@ -3,7 +3,7 @@
 </p>
 
 # SUSS     
-   
+      
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](paper/main.pdf) 
 [![Project page](https://img.shields.io/badge/project-page-1f6feb.svg)](https://nonberw.github.io/suss/)
 [![Live demo](https://img.shields.io/badge/live-demo-8250df.svg)](https://nonberw.github.io/suss/demo/)
