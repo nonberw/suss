@@ -2,7 +2,7 @@
   <img src="docs/figs/hero.png" width="100%" alt="Three panels. Left: a linear probe reads the Bayes estimate from the attention key-value memory with R squared 0.85 to 0.9, from the residual stream at most about 0.6. Middle: swapping only the context keys and values of blocks 3 and 4 with another episode's transfers about 0.92 of that episode's behaviour, block 1 about 0.12. Right: the in-context controller has a competitive median cost but fails on 10 percent of plants, against 1.4 percent for dithered certainty equivalence.">
 </p>
 
-# SUSS   
+# SUSS     
    
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](paper/main.pdf) 
 [![Project page](https://img.shields.io/badge/project-page-1f6feb.svg)](https://nonberw.github.io/suss/)
