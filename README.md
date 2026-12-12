@@ -5,7 +5,7 @@
 # SUSS  
    
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](paper/main.pdf) 
-[![Project page](https://img.shields.io/badge/project-page-1f6feb.svg)](https://nonberw.github.io/suss/).
+[![Project page](https://img.shields.io/badge/project-page-1f6feb.svg)](https://nonberw.github.io/suss/)
 [![Live demo](https://img.shields.io/badge/live-demo-8250df.svg)](https://nonberw.github.io/suss/demo/)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20models-nonberew%2Fsuss--models-ffd21e.svg)](https://huggingface.co/nonberew/suss-models)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24031898.svg)](https://doi.org/10.5281/zenodo.24031898)
